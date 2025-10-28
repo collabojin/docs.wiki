@@ -19,7 +19,7 @@
 * [Mongo](https://www.mongodb.com) for Document DBs
 * [Amazon Redshift](https://aws.amazon.com/redshift/) for petabyte-scale cloud data warehouse, if needed
 
-## Software Development Methodology
+## Software Development Methodology (SDM)
 * Agile development
 * Scrum
 * Code must be reviewed by at least one additional dev before pushing to production

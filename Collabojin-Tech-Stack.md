@@ -20,3 +20,13 @@
 * [Mongo](https://www.mongodb.com) for Document DBs
 * [Amazon Redshift](https://aws.amazon.com/redshift/) for petabyte-scale cloud data warehouse, if needed
 
+## Software Development Methodology
+* Agile development
+* Scrum
+* Code must be reviewed by at least one additional dev before pushing to production
+* Test and production environments
+* Continuous integration builds
+* Unit tests for critical areas
+* GitHub pull requests for features and bug fixes
+* Provide code comments when appropriate (i.e. complicated code, or code that isn't self evident)
+* Maintain documentation on GitHub using the pages area for your repo

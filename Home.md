@@ -5,4 +5,4 @@ Welcome to the Collabojin documentation - tools and processes that facilitate su
 ## Quick Links
 - [Getting Started](getting-started.md) TODO
 - [Collaboration Process](collaboration-process.md) TODO
-- [Tech Stack](tec-stack.md) Standard infrastructure, frameworks and languages
+- [Tech Stack](collabojin-tech-stack.md) Standard infrastructure, frameworks and languages

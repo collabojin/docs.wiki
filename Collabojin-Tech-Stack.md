@@ -3,3 +3,14 @@
 * Collabojin's [primary website](https://collabojin.com) is a [GitHub site](https://docs.github.com/en/pages).
 * This is Collabojin's Wiki, which is currently private to Collabojin members.
 * Collabojin will host it's apps on [Heroku](https://www.heroku.com/) (note: this may change - we are in discussion) Heroku is a PaaS (platform as a services) that site on top of [Amazon's AWS](https://aws.amazon.com/).
+
+## Web App Framework
+* [Spring Boot for Kotlin](https://kotlinlang.org/docs/jvm-get-started-spring-boot.html)
+* [React.js with TypeScript](https://react.dev/learn/typescript) for the UI
+
+## Languages
+## Official languages used for the Collabojin platform.
+* Primary app language: [Kotlin](https://kotlinlang.org/)
+* Web app UI language: [TypeScript](https://www.typescriptlang.org/)
+* Scripts: [Kotlin](https://kotlinlang.org/) or [Python](https://www.python.org/) (including [Mojo](https://www.modular.com/mojo) - a Pythonic language)
+

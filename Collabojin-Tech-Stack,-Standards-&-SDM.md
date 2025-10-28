@@ -1,4 +1,3 @@
-# Collabojin Tech Stack and Tech Standards
 ## Infrastructure
 * Collabojin's [primary website](https://collabojin.com) is a [GitHub site](https://docs.github.com/en/pages).
 * [GitHub](https://github.com) is used for all source control, tech documentation, bug tracking and task management. 

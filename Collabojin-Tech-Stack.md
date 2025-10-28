@@ -14,3 +14,8 @@
 * Web app UI language: [TypeScript](https://www.typescriptlang.org/)
 * Scripts: [Kotlin](https://kotlinlang.org/) or [Python](https://www.python.org/) (including [Mojo](https://www.modular.com/mojo) - a Pythonic language)
 
+## Data Bases
+* [Postgres](https://www.heroku.com/postgres/) for Relational DBs
+* [Mongo](https://www.mongodb.com) for Document DBs
+* [Amazon Redshift](https://aws.amazon.com/redshift/) for petabyte-scale cloud data warehouse, if needed
+

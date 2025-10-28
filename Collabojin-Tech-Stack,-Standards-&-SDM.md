@@ -1,7 +1,7 @@
 ## Infrastructure
 * Collabojin's [primary website](https://collabojin.com) is a [GitHub site](https://docs.github.com/en/pages).
 * [GitHub](https://github.com) is used for all source control, tech documentation, bug tracking and task management. 
-* This page is on the Collabojin Wiki, which works a lot like Wikipedia but with more flexibility and integration with the rest of GitHub.
+* This page is on the Collabojin Wiki, which works a lot like Wikipedia but with more flexibility and integration with the rest of GitHub. [More on GitHub Wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 * Collabojin will host it's apps on [Heroku](https://www.heroku.com/) (note: this may change - we are in discussion) Heroku is a PaaS (platform as a services) that site on top of [Amazon's AWS](https://aws.amazon.com/).
 
 ## Web App Framework

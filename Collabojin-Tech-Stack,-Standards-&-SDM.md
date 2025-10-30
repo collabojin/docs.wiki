@@ -5,7 +5,7 @@
 * Collabojin will host it's apps on [Heroku](https://www.heroku.com/) (note: this may change - we are in discussion) Heroku is a PaaS (platform as a services) that site on top of [Amazon's AWS](https://aws.amazon.com/).
 
 ## Web App Framework
-* [Spring Boot for Kotlin](https://kotlinlang.org/docs/jvm-get-started-spring-boot.html) or [Ktor](https://ktor.io/)
+* [Spring Boot for Kotlin](https://kotlinlang.org/docs/jvm-get-started-spring-boot.html) (very feature rich, proven) or [Ktor](https://ktor.io/) (designed for Kotlin, idiomatic, fast and easy to learn and get started, even if you are new to Kotlin)
 * [React.js with TypeScript](https://react.dev/learn/typescript) for the UI
 
 ## Languages

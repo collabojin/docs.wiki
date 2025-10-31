@@ -8,15 +8,15 @@
 * [Spring Boot for Kotlin](https://kotlinlang.org/docs/jvm-get-started-spring-boot.html): Very feature rich, proven or [Ktor](https://ktor.io/): Designed for Kotlin, idiomatic, fast and easy to learn and get started, even if you are new to Kotlin.
 * [React.js with TypeScript](https://react.dev/learn/typescript) for the UI
 
-## AI Models
-* [ChatGPT](https://chatgpt.com/)
-* [Claude.ai](https://claude.ai)
-
 ## Languages
 ## Official languages used for the Collabojin platform.
 * Primary app language: [Kotlin](https://kotlinlang.org/)
 * Web app UI language: [TypeScript](https://www.typescriptlang.org/)
 * Scripts: [Kotlin](https://kotlinlang.org/) or [Python](https://www.python.org/) (including [Mojo](https://www.modular.com/mojo) - a Pythonic language)
+
+## AI Models
+* [ChatGPT](https://chatgpt.com/)
+* [Claude.ai](https://claude.ai)
 
 ## Data Bases
 * [Postgres](https://www.heroku.com/postgres/) for Relational DBs

@@ -7,4 +7,4 @@ Welcome to the Collabojin Wiki. Here we discuss the project, tools and processes
 - [Collaboration Process](collaboration-process.md) TODO
 - [Critical Thinking](criticalthinking.md) TODO
 - [Tech Stack](Collabojin-Tech-Stack,-Standards-&-SDM) Standard infrastructure, frameworks and languages
-- [Open Source Software License](open-source-license)
+- [MIT Software License](https://opensource.org/license/mit)

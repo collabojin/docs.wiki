@@ -5,4 +5,5 @@ Welcome to the Collabojin Wiki. Here we discuss the project, tools and processes
 ## Quick Links
 - [Getting Started with Collabojin Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
 - [Collaboration Process](collaboration-process.md) TODO
+- [Critical Thinking](critical-thinking.md) TODO
 - [Tech Stack](Collabojin-Tech-Stack,-Standards-&-SDM) Standard infrastructure, frameworks and languages

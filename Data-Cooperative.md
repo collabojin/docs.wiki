@@ -1,1 +1,0 @@
-A data cooperative is a member-owned and democratically governed organization where individuals voluntarily pool their data to collectively manage, control, and benefit from its use.

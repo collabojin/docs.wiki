@@ -1,1 +1,7 @@
-Critical Thinking is critical.
+# Creativity
+
+# Critical Thinking
+
+# Communication
+
+# Collaboration 
